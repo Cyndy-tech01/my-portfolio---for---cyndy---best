@@ -1,0 +1,270 @@
+/* ==========================================================================
+   RESET & GLOBAL STYLES (Demonstrates Element Selectors & Text Fonts)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures padding doesn't break element widths */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f9f9f9;
+    padding-top: 60px; /* Prevents fixed navbar from covering header content */
+}
+
+/* ==========================================================================
+   1. NAVBAR STYLES (Demonstrates position: fixed and Flexbox)
+   ========================================================================== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #2c3e50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px; /* Box Model: Padding */
+    z-index: 1000;  /* Keeps navbar on top of all other elements */
+    border-bottom: 2px solid #34495e; /* Box Model: Border */
+}
+
+.nav-logo {
+    color: #ffffff;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 20px; /* Box Model: Margin */
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    color: #1abc9c;
+}
+
+/* ==========================================================================
+   2. HEADER SECTION (Demonstrates ID Selector & Text Alignment)
+   ========================================================================== */
+#home {
+    background: linear-gradient(135deg, #1abc9c, #2c3e50);
+    color: #ffffff;
+    text-align: center; /* Text Styling: Alignment */
+    padding: 100px 20px; /* Box Model: Padding */
+}
+
+.main-title {
+    font-size: 3rem; /* Text Styling: Font Size */
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.social-hero-links .social-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #2c3e50;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 0 10px;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.social-hero-links .social-btn:hover {
+    background-color: #2c3e50;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   3. ABOUT ME SECTION (Side-by-Side Flexbox Layout)
+   ========================================================================== */
+.about-section {
+    padding: 80px 40px;
+    max-width: 1100px;
+    margin: 0 auto; /* Centers the section horizontally */
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 40px; /* Spacing between the image and text */
+}
+
+.about-img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%; /* Makes image circular */
+    object-fit: cover;
+    border: 5px solid #1abc9c; /* Box Model: Border */
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   4. SKILLS SECTION (Flexbox Wrap Layout)
+   ========================================================================== */
+.skills-section {
+    background-color: #f0f3f4;
+    padding: 80px 40px;
+}
+
+.skills-flex-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows skills to drop to next line on small screens */
+    justify-content: center;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.skill-card {
+    background-color: #ffffff;
+    padding: 15px 30px; /* Box Model: Padding */
+    border-radius: 8px;
+    font-weight: 600;
+    color: #34495e;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-left: 4px solid #1abc9c; /* Small stylistic border accent */
+}
+
+/* ==========================================================================
+   5. PROJECTS SECTION (Card Layout using Flexbox/Grid principles)
+   ========================================================================== */
+.projects-section {
+    padding: 80px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.projects-grid-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.project-card {
+    background-color: #ffffff;
+    flex: 1 1 calc(33.333% - 20px); /* Forces 3 items per row, shrinking on smaller screens */
+    min-width: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.project-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 25px; /* Box Model: Padding */
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.project-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.project-desc {
+    font-size: 0.95rem;
+    color: #666666;
+    margin-bottom: 20px;
+    flex-grow: 1; /* Pushes the button to the bottom if text lengths differ */
+}
+
+.view-project-btn {
+    display: block;
+    text-align: center;
+    background-color: #1abc9c;
+    color: #ffffff;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover Effect */
+.view-project-btn:hover {
+    background-color: #16a085;
+}
+
+/* ==========================================================================
+   6. CONTACT SECTION STYLES (Demonstrates Text Colors & Links)
+   ========================================================================== */
+/* --- Contact Section Styles --- */
+.contact-section {
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact-email, .contact-email a {
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* --- Social Links (Flexbox & Box Model) --- */
+.social-links {
+    margin: 30px 0;
+    display: flex;            /* Enables side-by-side layout */
+    justify-content: center;  /* Centers the links horizontally */
+    gap: 20px;                /* Adds spacing between links */
+}
+
+.social-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #1abc9c;
+}
